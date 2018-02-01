@@ -1,4 +1,3 @@
-# Overview
 This is a Python package to interface with an Insteon Powerline Modem (formerly called "PowerLinc"). It should work with either the USB or RS-232 serial based devices such as the 2413U, 2412S, and 2448A7. Other models have not been tested but the underlying protocol is dusty and ancient and we wouldn't be surprised to learned that this package works fine on some Bakelite X10 oddity from the 1980s. If you find success with something, please let us know.
 
 For an overview of the Insteon technology see http://www.insteon.com/technology. 
