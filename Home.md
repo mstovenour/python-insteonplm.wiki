@@ -6,13 +6,13 @@ Work on the Hub is underway but if you are looking for a library to work with th
 This insteonplm package was created primarily to support an INSTEON PLM platform for the Home Assistant automation platform but it is structured to be general-purpose and should be usable for other applications as well.
 
 # Contents
-Start up
-IM Object
+## Start up
+## IM Object
 * PLM subclass
 * Hub subclass
-Message Object
-Device Object
-X10 Device Object
-State Object
-How messages are sent
-How messages are received
+## Message Object
+## Device Object
+## X10 Device Object
+## State Object
+## How messages are sent
+## How messages are received
