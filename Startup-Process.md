@@ -28,13 +28,4 @@ loop.run_forever()
 * **workdir**: Working director to store the device information found during startup. If this value is set a file will be saved in this directory called `insteon_plm_device_info.dat`. This file will be read on subsequent startups to improve startup time.
 * **poll_devices**: Boolean value to tell the Insteon Modem to poll the device status.
 
-The `Connection` class has the following properties:
-* **device**: The posix path to the PLM USB or serial port. 
-* **host**: The host name or IP address of the Hub
-* **password**: The local connection password of the Hub
-* **port**: The IP port number of the Hub
-* **protocol**: An `asyncio` [Protocol](https://docs.python.org/3/library/asyncio-protocol.html#protocol-classes)class. This is also the Insteon Modem (i.e. PLM or Hub)
-* **username**: The local connection username of the Hub
-* **transport**: An `asyncio` [Transport](https://docs.python.org/3/library/asyncio-protocol.html#transports). This is either a `serial.aio` serial transport or an `aiohttp` HTTP transport.
-
-The `Connection class supports the following methods:
+Once the connection to the Insteon Modem is made, the IM class method `connection_made` is called. 
