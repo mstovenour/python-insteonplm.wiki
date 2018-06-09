@@ -10,7 +10,7 @@ The Connection class is an `asyncio.transport` class. Specifically it is either 
 
 The `Connection class supports the following methods:
 
-##**create**
+## **create**
 
 `create` is a factory method and returns a `Connection` class. It accepts the following parameters:
 * **auto_reconnect**: Boolean value to tell the Connection class to reconnect if the connection is lost
@@ -23,11 +23,11 @@ The `Connection class supports the following methods:
 * **workdir**: Working director to store the device information found during startup. If this value is set a file will be saved in this directory called `insteon_plm_device_info.dat`. This file will be read on subsequent startups to improve startup time.
 * **poll_devices**: Boolean value to tell the Insteon Modem to poll the device status.
 
-##**close**
+## **close**
 The `close` method closes the `protocol` `transport`. In other words it closes the serial connection to the PLM or the HTTP session to the Hub.
 
-##**halt**
+## **halt**
 The `halt` method closes the `protocol` `transport` and prevents reconnecting until a `resume` call is made.
 
-##**resume**
+## **resume**
 The `resume` method allows the `protocol.transport` to reconnect after a `halt` command is sent.
