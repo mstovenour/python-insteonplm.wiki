@@ -1,4 +1,4 @@
-To startup up the InsteonPLM module create a call to `insteonplm.Connection.create`. Ideally this is wrapped in an `asyncio` loop. A simple startup example would be:
+To startup up the InsteonPLM module create a call to `insteonplm.Connection.create`. This must be wrapped in an `asyncio` loop. A simple startup example would be:
 
 ```
 import asyncio
