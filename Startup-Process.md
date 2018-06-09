@@ -4,18 +4,15 @@ To startup up the InsteonPLM module create a call to `insteonplm.Connection.crea
 import asyncio
 import insteonplm
 
-loop = asyncio.get_event_loop()
-loop.run_forever(start_insteonplm(loop))
 
 @asyncio.coroutine
 def start_insteonplm(loop):
     connection = insteonplm.Connection.create(
             device='/dev/some_device',
-            host='some_hostname_or_ip_address',
-            port='some_ip_port',
-            username='some_username',
-            password='some_password',
-            loop=loop,
-            poll_devices=True,
-            workdir='some_directory_name')
+            loop=loop)
+
+
+loop = asyncio.get_event_loop()
+asyncio.ensure_future(start_insteonplm(loop))
+loop.run_forever()
 ```
