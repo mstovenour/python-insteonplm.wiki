@@ -11,12 +11,16 @@ This insteonplm package was created primarily to support an INSTEON PLM platform
 * [IM Class](https://github.com/nugget/python-insteonplm/wiki/IM-Class)
     * [PLM subclass](https://github.com/nugget/python-insteonplm/wiki/IM-Class#plm-class)
     * [Hub subclass](https://github.com/nugget/python-insteonplm/wiki/IM-Class#hub-class)
-* Message Class
-* Device Class
-* X10 Device Class
-* State Class
-* How messages are sent
-* How messages are received
+* Messages
+    * How messages are sent
+    * How messages are received
+    * Message Classes
+* Devices
+    * Device Class
+    * X10 Device Class
+* States
+    * State Class
+
 
 # Tested Devices
 For a list of devices that have been tested to work please look here <link needed>.
