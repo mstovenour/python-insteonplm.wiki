@@ -43,20 +43,28 @@ Public methods:
 
 ## AllLinkCleanupStatusReport
 Public properties:
-acknak
-isack
-isnak
+* **acknak**: 
+* **isack**: 
+* **isnak**: 
 
 Public methods:
-from_raw_message
+* **from_raw_message**: 
 
 
 ## AllLinkComplete
 Public properties:
-'address', 'category', 'firmware', 'group', ''iscontroller', 'isdeleted', 'isresponder', 'linkcode', 'subcategory'
+* **address**: 
+* **category**: 
+* **firmware**: 
+* **group**: 
+* **iscontroller**: 
+* **isdeleted**: 
+* **isresponder**: 
+* **linkcode**: 
+* **subcategory**: 
 
 Public methods:
-'from_raw_message', 
+'from_raw_message**: 
 
 
 ## AllLinkRecordResponse
