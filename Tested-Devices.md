@@ -9,12 +9,12 @@ If you have a device that is not in the known good device list or you have teste
 ### Tested Device List
 <table>
 <tr><td>Cat</td><td>Subcat</td><td>Model</td><td>Description</td><td>Tested By</td><td>Comment</td></tr>
-<tr><td>0x01</td><td>0x1f</td><td>2466D</td><td></td><td>teharris1</td><td></td></tr>
-<tr><td>0x02</td><td>0x0d</td><td>2466S</td><td></td><td>teharris1</td><td></td></tr>
-<tr><td>0x02</td><td>0x1a</td><td>2466SW</td><td></td><td>teharris1</td><td></td></tr>
-<tr><td>0x02</td><td>0x2a</td><td>2477S</td><td></td><td>teharris1</td><td></td></tr>
-<tr><td>0x02</td><td>0x38</td><td>2634-222</td><td></td><td>teharris1</td><td></td></tr>
-<tr><td>0x02</td><td>0x39</td><td>2663-222</td><td></td><td>teharris1</td><td></td></tr>
-<tr><td>0x03</td><td>0x20</td><td>2427U</td><td></td><td>teharris1</td><td></td></tr>
-<tr><td>0x10</td><td>0x01</td><td>2842-2</td><td></td><td>teharris1</td><td></td></tr>
+<tr><td>0x01</td><td>0x1f</td><td>2466D</td><td>ToggleLinc Dimmer</td><td>teharris1</td><td></td></tr>
+<tr><td>0x02</td><td>0x0d</td><td>2466S</td><td>ToggleLinc On/Off</td><td>teharris1</td><td></td></tr>
+<tr><td>0x02</td><td>0x1a</td><td>2466SW</td><td>ToggleLinc On/Off</td><td>teharris1</td><td></td></tr>
+<tr><td>0x02</td><td>0x2a</td><td>2477S</td><td>SwitchLinc Relay (Dual-Band)</td><td>teharris1</td><td></td></tr>
+<tr><td>0x02</td><td>0x38</td><td>2634-222</td><td>On/Off Outdoor Module</td><td>teharris1</td><td></td></tr>
+<tr><td>0x02</td><td>0x39</td><td>2663-222</td><td>On/Off Outlet</td><td>teharris1</td><td></td></tr>
+<tr><td>0x03</td><td>0x20</td><td>2448A7</td><td>USB Adapter</td><td>teharris1</td><td></td></tr>
+<tr><td>0x10</td><td>0x01</td><td>2842-222</td><td>Motion Sensor</td><td>teharris1</td><td>Motion only. Not light and battery sensors.</td></tr>
 </table>
