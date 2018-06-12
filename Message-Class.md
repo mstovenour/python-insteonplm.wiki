@@ -1,24 +1,24 @@
 The `Message` class is the abstract base class for all Insteon message types. The following message types are supported:
-* AllLinkCleanupFailureReport
-* AllLinkCleanupStatusReport
-* AllLinkComplete
-* AllLinkRecordResponse
-* ButtonEventReport
-* CancelAllLinking
-* ExtendedReceive
-* ExtendedSend
-* GetFirstAllLinkRecord
-* GetIMInfo
-* GetImConfiguration
-* GetNextAllLinkRecord
-* ResetIM
-* SendAlllinkCommand
-* StandardReceive
-* StandardSend
-* StartAllLinking
-* UserReset
-* X10received
-* X10send
+* [AllLinkCleanupFailureReport](#AllLinkCleanupFailureReport)
+* [AllLinkCleanupStatusReport](#AllLinkCleanupStatusReport)
+* [AllLinkComplete](#AllLinkComplete)
+* [AllLinkRecordResponse](#AllLinkRecordResponse)
+* [ButtonEventReport](#ButtonEventReport)
+* [CancelAllLinking](#CancelAllLinking)
+* [ExtendedReceive](#ExtendedReceive)
+* [ExtendedSend](#ExtendedSend)
+* [GetFirstAllLinkRecord](#GetFirstAllLinkRecord)
+* [GetIMInfo](#GetIMInfo)
+* [GetImConfiguration](#GetImConfiguration)
+* [GetNextAllLinkRecord](#GetNextAllLinkRecord)
+* [ResetIM](#ResetIM)
+* [SendAlllinkCommand](#SendAlllinkCommand)
+* [StandardReceive](#StandardReceive)
+* [StandardSend](#StandardSend)
+* [StartAllLinking](#StartAllLinking)
+* [UserReset](#UserReset)
+* [X10received](#X10received)
+* [X10send](#X10send)
 
 The `Message` class has the following public properties:
 * **bytes**: Returns the message as a byte string.
@@ -31,3 +31,44 @@ The `Message` class has the following public properties:
 The `Message` class has the following public methods:
 * **matches_pattern**: Tests to determine if the current message matches a pattern of another message. This is primarily used internally by the module to define message handling and message callbacks. See the `MessageCallbacks` class for more information. The `matches_pattern` class takes the following parameters:
     * **other**: The message to compare the current message to for pattern matching.
+
+## AllLinkCleanupFailureReport
+
+## AllLinkCleanupStatusReport
+
+## AllLinkComplete
+
+## AllLinkRecordResponse
+
+## ButtonEventReport
+
+## CancelAllLinking
+
+## ExtendedReceive
+
+## ExtendedSend
+
+## GetFirstAllLinkRecord
+
+## GetIMInfo
+
+## GetImConfiguration
+
+## GetNextAllLinkRecord
+
+## ResetIM
+
+## SendAlllinkCommand
+
+## StandardReceive
+
+## StandardSend
+
+## StartAllLinking
+
+## UserReset
+
+## X10received
+
+## X10send
+
