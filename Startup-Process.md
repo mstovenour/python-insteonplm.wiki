@@ -30,7 +30,8 @@ loop.run_forever()
 
 Once the connection to the Insteon Modem is made, the IM class method `connection_made` is called. `connection_made` is a standard callback require by the `asyncio.protocol` interface and it receives a `transport` object as a parameter. The `connection_made` method starts the device setup process which includes the following processes:
 
-* **add known devices**: Read the `insteon_plm_device_info.dat` file for saved devices from prior startups. It also reads the `device_override` values which can optionally be passed to the IM prior to startup. Both of these initial loads prepopulate the `IM.devices` list of linked devices.
+* **add saved devices**: Read the `insteon_plm_device_info.dat` file for saved devices from prior startups. These saved devices are loaded into the `IM.devices` list of linked devices.
+* **device overrides**:  Reads the `device_override` values which can optionally be passed to the IM prior to startup. A `device_override` is used to tell the Insteon Modem the device category and subcategory in the event that the device information record is not returned by the device. It is most useful for battery operated devices that do not respond to requests. These devices are loaded into the `IM.devices` list of linked devices.
 * **load the IM All-Link database**: The IM All-Link database is scanned for all records. This is loaded into the `IM.aldb` list.
 * **device info**: Queary each device for its device info (cmd1: 0x10). If a device responds with a device info record, and the device type is in the Insteon Product Database (IPDB), it is added to the `IM.devices` list. This is attempted 5 times. If a device does not respond after 5 attempts, the request is canceled and the device is not added to the `IM.devices` list. 
 * **save device info**: Save the device information to the `insteon_plm_device_info.dat` file. This requires that the `workdir` parameter has been set.
