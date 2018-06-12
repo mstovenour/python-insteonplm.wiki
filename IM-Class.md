@@ -30,6 +30,16 @@ The IM class contains the following public methods:
 * **add_device_not_active_callback**: Used by the control software to register a callback which is called when a device in the All-Link database does not respond to a device information request. During startup, each device is queried for its device information. If a device does not respond after five attempts, the device is determined to be unavailable and the registered callback is called to notify the control software of the unresponsive device. The `add_all_link_done_callback` takes the following parameters:
     * **callback**: The method to callback when a device is deemed to be unresponsive during startup. The callback implements the following interface: `callback(device_address)` where `device_address` is an `Address` instance representing the device's Insteon address.
 
+* **poll_devices**: Poll each device state for its status. The polling is an asynchronous process and therefore is non-blocking. This method is not a coroutine.
+
+* **start_all_linking**: Places the IM in linking mode. The `start_all_linking` method takes the following parameters:
+    * **mode**: Determines if the mode is Responder, Controller, Either or Delete. Possible values of `mode` are 0 | 1 | 3 | 255
+        * **0** - PLM is responder
+        * **1** - PLM is controller
+        * **3** - Device that initiated All-Linking is Controller
+        * **255** = Delete All-Link
+    * **group** : All-Link group number (0 - 255)
+
 ## PLM Class
 
 
