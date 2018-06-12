@@ -7,7 +7,7 @@ Work on the Hub is underway but if you are looking for a library to work with th
 
 This insteonplm package was created primarily to support an INSTEON PLM module for the Home Assistant automation platform but it is structured to be general-purpose and should be usable for other applications as well.
 
-While the documentation here may be helpful, if you want to see working code, please look at the [`tools.py`](https://github.com/nugget/python-insteonplm/blob/master/insteonplm/tools.py) module for working code that demonstrates the use of many of the basic functions of the module.
+While the documentation here may be helpful, if you want to see working code, please look at the [`tools.py`](https://github.com/nugget/python-insteonplm/blob/master/insteonplm/tools.py) module for an example that demonstrates the use of many of the basic functions of the module.
 
 # Contents
 * Installation
