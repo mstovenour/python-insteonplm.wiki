@@ -14,7 +14,7 @@ This insteonplm package was created primarily to support an INSTEON PLM platform
 * Messages
     * How messages are sent
     * How messages are received
-    * Message Classes
+    * [Message Classes](https://github.com/nugget/python-insteonplm/wiki/Message-Class)
 * Devices
     * Device Class
     * X10 Device Class
