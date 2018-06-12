@@ -8,7 +8,7 @@ If you have a device that is not in the known good device list or you have teste
 
 <table>
 <tr><td>Cat</td><td>Subcat</td><td>Model</td><td>Description</td><td>Tested By</td><td>Comment</td></tr>
-<tr><td>0x01</td><td>0x1f</td><td>2466D</td><td></td><td>@teharris1</td><td></td></tr>
+<tr><td>0x01</td><td>0x1f</td><td>2466D</td><td></td><td>teharris1</td><td></td></tr>
 <tr><td>0x02</td><td>0x0d</td><td>2466S</td><td></td><td>teharris1</td><td></td></tr>
 <tr><td>0x02</td><td>0x1a</td><td>2466SW</td><td></td><td>teharris1</td><td></td></tr>
 <tr><td>0x02</td><td>0x2a</td><td>2477S</td><td></td><td>teharris1</td><td></td></tr>
