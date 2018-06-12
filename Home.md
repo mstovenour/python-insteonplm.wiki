@@ -11,7 +11,7 @@ This insteonplm package was created primarily to support an INSTEON PLM platform
 * [IM Class](https://github.com/nugget/python-insteonplm/wiki/IM-Class)
     * [PLM subclass](https://github.com/nugget/python-insteonplm/wiki/IM-Class#plm-class)
     * [Hub subclass](https://github.com/nugget/python-insteonplm/wiki/IM-Class#hub-class)
-* Messages
+* [Messages](https://github.com/nugget/python-insteonplm/wiki/Messages)
     * How messages are sent
     * How messages are received
     * [Message Classes](https://github.com/nugget/python-insteonplm/wiki/Message-Class)
