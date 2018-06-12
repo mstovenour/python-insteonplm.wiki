@@ -7,10 +7,10 @@ This insteonplm package was created primarily to support an INSTEON PLM platform
 
 # Contents
 * [Tested devices](https://github.com/nugget/python-insteonplm/wiki#tested-devices)
-* Start up
-* IM Object
-    * PLM subclass
-    * Hub subclass
+* [Start up](https://github.com/nugget/python-insteonplm/wiki/Startup-Process)
+* [IM Object](https://github.com/nugget/python-insteonplm/wiki/IM-Class)
+    * [PLM subclass](https://github.com/nugget/python-insteonplm/wiki/IM-Class#plm-class)
+    * [Hub subclass](https://github.com/nugget/python-insteonplm/wiki/IM-Class#hub-class)
 * Message Object
 * Device Object
 * X10 Device Object
