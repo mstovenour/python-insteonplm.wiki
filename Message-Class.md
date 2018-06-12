@@ -64,126 +64,215 @@ Public properties:
 * **subcategory**: 
 
 Public methods:
-'from_raw_message**: 
+* **from_raw_message**: 
 
 
 ## AllLinkRecordResponse
 Public properties:
-'address', 'controlFlags', 'group', 'isController', 'isRecordinuse', 'isSlave', 'linkdata1', 'linkdata2', 'linkdata3'
+**: address**: 
+* **controlFlags**: 
+* **group**: 
+* **isController**: 
+* **isRecordinuse**: 
+* **isSlave**: 
+* **linkdata1**: 
+* **linkdata2**: 
+* **linkdata3**: 
 
 Public methods:
-'from_raw_message', 
+* **from_raw_message**: 
 
 
 ## ButtonEventReport
 Public properties:
+* **event**:
+* **eventText**:
 
 Public methods:
-'from_raw_message', 
+* **from_raw_message**: 
 
 
 ## CancelAllLinking
 Public properties:
+* **acknak**:
+* **isack**:
+* **isnak**:
 
 Public methods:
-'from_raw_message', 
+* **from_raw_message**:  
 
 
-## ExtendedReceive
+##ExtendedReceive
 Public properties:
+* **address**: 
+* **cmd1**: 
+* **cmd2**: 
+* **flags**: 
+* **target**: 
+* **targetHi**: 
+* **targetLow**: 
+* **targetMed**: 
+* **userdata**: 
 
 Public methods:
-'from_raw_message', 
+* **from_raw_message**: 
+* **template**: 
 
 
 ## ExtendedSend
 Public properties:
+* **acknak**: 
+* **address**: 
+* **cmd1**: 
+* **cmd2**: 
+* **flags**: 
+* **isack**: 
+* **isnak**: 
+* **userdata**: 
 
 Public methods:
-'from_raw_message', 
+* **from_raw_message**: 
+* **template**: 
 
 
 ## GetFirstAllLinkRecord
 Public properties:
+* **acknak**: 
+* **isack**: 
+* **isnak**: 
 
 Public methods:
-'from_raw_message', 
+* **from_raw_message**:  
 
 
 ## GetIMInfo
 Public properties:
+* **acknak**: 
+* **address**: 
+* **category**: 
+* **firmware**: 
+* **isack**: 
+* **isnak**: 
+* **subcategory**: 
 
 Public methods:
-'from_raw_message', 
+* **from_raw_message**: 
 
 
 ## GetImConfiguration
 Public properties:
+* **acknak**: 
+* **imConfigurationFlags**: 
+* **isack**: 
+* **isnak**: 
 
 Public methods:
-'from_raw_message', 
+* **from_raw_message**: 
 
 
 ## GetNextAllLinkRecord
 Public properties:
+* **acknak**: 
+* **isack**: 
+* **isnak**: 
 
 Public methods:
-'from_raw_message', 
+* **from_raw_message**: 
 
 
 ## ResetIM
 Public properties:
+* **acknak**: 
+* **isack**: 
+* **isnak**: 
 
 Public methods:
-'from_raw_message', 
+* **from_raw_message**:  
 
 
 ## SendAlllinkCommand
 Public properties:
+* **allLinkCommmand**:  
+* **broadcastCommand**:  
+* **group**:  
+* **isack**:  
+* **isnak**:  
 
 Public methods:
-'from_raw_message', 
+* **from_raw_message**:  
 
 
 ## StandardReceive
 Public properties:
+* **address**: 
+* **cmd1**: 
+* **cmd2**: 
+* **flags**: 
+* **target**: 
+* **targetHi**: 
+* **targetLow**: 
+* **targetMed**: 
 
 Public methods:
-'from_raw_message', 
+* **from_raw_message**:  
+* **template**: 
 
 
 ## StandardSend
 Public properties:
+* **acknak**: 
+* **address**: 
+* **cmd1**: 
+* **cmd2**: 
+* **flags**: 
+* **isack**: 
+* **isnak**: 
 
 Public methods:
-'from_raw_message', 
+* **from_raw_message**:  
+* **template**: 
 
 
 ## StartAllLinking
 Public properties:
+* **acknak**: 
+* **group**: 
+* **isack**: 
+* **isnak**: 
+* **linkCode**: 
 
 Public methods:
-'from_raw_message', 
+* **from_raw_message**: 
 
 
 ## UserReset
 Public properties:
-
+* **None**
 Public methods:
-'from_raw_message', 
+* **from_raw_message**:  
 
 
 ## X10received
 Public properties:
+* **command_msg**: 
+* **flag**: 
+* **rawX10**: 
+* **unit_code_msg**: 
 
 Public methods:
-'from_raw_message', 
+* **from_raw_message**:  
 
 
 ## X10send
 Public properties:
+* **acknak'**: 
+* **command_msg**: 
+* **flag**: 
+* **isack**: 
+* **isnak**: 
+* **rawX10**: 
+* **unit_code_msg**: 
 
 Public methods:
-'from_raw_message', 
-
+* **from_raw_message**:  
 
