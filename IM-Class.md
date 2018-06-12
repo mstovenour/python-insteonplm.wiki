@@ -32,6 +32,11 @@ The IM class contains the following public methods:
 
 * **poll_devices**: Poll each device state for its status. The polling is an asynchronous process and therefore is non-blocking. This method is not a coroutine.
 
+* **send_msg**: Send an Insteon message to the IM or device. The message is place in a send queue which is cycled through asynchronously. Messages are sent from the queue in the order they are entered (FIFO) This method is non-blocking and this method is not a coroutine. The `send_msg` method takes the following parameters:
+    * **msg**: An Insteon `Message` instance that represents the message to send.
+    * **wait_nak**: (Optional) Instructs the `IM` class to wait for an ACK/NAK response from the PLM. The default is `True`. If an ACK or a NAK is not received from the IM, the assumption is made that the message was not sent and the message is put back in the send queue.
+    * **wait_timeout**: (Optional) Instructs the `IM` class to wait `n` number of seconds, or partial seconds, for an ACK or a NAK response from the IM. If no ACK or NAK message is received within the `wait_timeout` period, the message is assumed to have not been sent and the message is placed back in the send queue.
+
 * **start_all_linking**: Places the IM in linking mode. The `start_all_linking` method takes the following parameters:
     * **mode**: Determines if the mode is Responder, Controller, Either or Delete. Possible values of `mode` are 0 | 1 | 3 | 255
         * **0** - PLM is responder
@@ -39,6 +44,17 @@ The IM class contains the following public methods:
         * **3** - Device that initiated All-Linking is Controller
         * **255** = Delete All-Link
     * **group** : All-Link group number (0 - 255)
+
+* **add_x10_device**: Add an X10 device to the `IM.devices` list. The `add_x10_device` method takes 
+    * **housecode**: The X10 houscode (A - P)
+    * **unitcode**: The X10 unitcode (1 - 16)
+    * **feature**: The X10 feature set to support. The default feature code is `OnOff` The available feature sets are:
+        * **OnOff**: A device which supports `on` and `off` commands.
+        * **Dimmable**: A device which supports `on`, `off`, `bright` and `dim` commands.
+        * **Sensor**: A device that sends `on` and `off` commands.
+        * **AllUnitsOff**: A device that sends the `all_units_off` command
+        * **AllLightsOn**: A device that sends the `all_lights_on` command
+        * **AllLightsOff**: A device that sends the `all_lights_off` command
 
 ## PLM Class
 
