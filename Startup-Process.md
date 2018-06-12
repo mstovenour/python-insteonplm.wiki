@@ -28,8 +28,12 @@ loop.run_forever()
 * **workdir**: Working director to store the device information found during startup. If this value is set a file will be saved in this directory called `insteon_plm_device_info.dat`. This file will be read on subsequent startups to improve startup time.
 * **poll_devices**: Boolean value to tell the Insteon Modem to poll the device status.
 
-Once the connection to the Insteon Modem is made, the IM class method `connection_made` is called. `connection_made` is a standard callback require by the `asyncio.protocol` interface and it recieves a `transport` object as a parameter. The `connection_made` method starts the device setup process which includes the following processes:
+Once the connection to the Insteon Modem is made, the IM class method `connection_made` is called. `connection_made` is a standard callback require by the `asyncio.protocol` interface and it receives a `transport` object as a parameter. The `connection_made` method starts the device setup process which includes the following processes:
 
+* **add known devices**: Read the `insteon_plm_device_info.dat` file for saved devices from prior startups. It also reads the 'device_override` values which can optionally be passed to the IM prior to startup. Both of these initial loads prepopulate the `IM.devices` list of linked devices.
+* **load the IM All-Link database**: The IM All-Link database is scanned for all records. This is loaded into the `IM.aldb` list.
+* **device info**: Queary each device for its device info (cmd1: 0x10). If a device responds with a device info record, and the device type is in the Insteon Product Database (IPDB), it is added to the `IM.devices` list. This is attempted 5 times. If a device does not respond after 5 attempts, the request is canceled and the device is not added to the `IM.devices` list. 
+* **save device info**: Save the device information to the `insteon_plm_device_info.dat` file. This requires that the `workdir` parameter has been set.
+* **device status**: This is an optional step to query each device that can return status (i.e. some devices are only controllers, such as the motion sensor, and so no status is possible). 
 
-* **add known devices**: The IM reads the `insteon_plm_device_info.dat` file for saved devices from prior startups. It also reads the 'device_override` values which can optionally be passed to the IM prior to startup. Both of these initial loads prepopulate the `IM.devices` list of linked devices.
-* **load the IM All-Link database**: 
+At this point, the startup is complete. 
