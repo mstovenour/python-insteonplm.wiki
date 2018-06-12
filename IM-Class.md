@@ -35,7 +35,7 @@ The IM class contains the following public methods:
 * **send_msg**: Send an Insteon message to the IM or device. The message is place in a send queue which is cycled through asynchronously. Messages are sent from the queue in the order they are entered (FIFO) This method is non-blocking and this method is not a coroutine. The `send_msg` method takes the following parameters:
     * **msg**: An Insteon `Message` instance that represents the message to send.
     * **wait_nak**: (Optional) Instructs the `IM` class to wait for an ACK/NAK response from the PLM. The default is `True`. If an ACK or a NAK is not received from the IM, the assumption is made that the message was not sent and the message is put back in the send queue.
-    * **wait_timeout**: (Optional) Instructs the `IM` class to wait `n` number of seconds, or partial seconds, for an ACK or a NAK response from the IM. If no ACK or NAK message is received within the `wait_timeout` period, the message is assumed to have not been sent and the message is placed back in the send queue.
+    * **wait_timeout**: (Optional) Instructs the `IM` class to wait `n` number of seconds, or partial seconds, for an ACK or a NAK response from the IM. If no ACK or NAK message is received within the `wait_timeout` period, the message is assumed to have not been sent and the message is placed back in the send queue. The default value is `1.5` seconds.
 
 * **start_all_linking**: Places the IM in linking mode. The `start_all_linking` method takes the following parameters:
     * **mode**: Determines if the mode is Responder, Controller, Either or Delete. Possible values of `mode` are 0 | 1 | 3 | 255
