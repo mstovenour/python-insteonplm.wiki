@@ -9,12 +9,14 @@ The IM class contains the following public properties:
 * **devices**: An instance of `LinkedDevices` that contains the list of Insteon and X10 devices that the IM can communicate to. 
 * **loop**: The asyncio loop used to provide asynchronous handling of Insteon messages.
 * **message_callbacks**: An instance of `MessageCallbacks` used to define how inbound messages are processed by the module.
+
+The IM class contains the following public methods:
 * **connection_made**: An `asyncio.protocol` interface method which is called after a connection is made to the physical device.
 * **data_received**: An `asyncio.protocol` interface method which is called when the underlying transport receives data from the physical device.
 * **connection_lost**: An `asyncio.protocol` interface method which is called after the connection to the physical device is lost.
-* **add_device_callback**: Used by the control software to register a callback when a new device is added to the `IM.devices` list. During startup the IM ALDB is queried for the linked devices and each device is queried for its device information. When a new device is found, the registered callback(s) are called with the following interface:
-   `callback(device)`
-where `device` is an Insteon `Device` or an `X10Device`.
+* **add_device_callback**: Used by the control software to register a callback when a new device is added to the `IM.devices` list. During startup the IM ALDB is queried for the linked devices and each device is queried for its device information. When a new device is found, the registered callback(s) implements the following interface: `callback(device)`where `device` is an Insteon `Device` or an `X10Device`.
+* **add_all_link_done_callback**: Used by the control software to register a callback which is called when the All-Link database is loaded into the IM. The callback(s) implements the following interface: `callback(device_address)` where `device_address` is an `Address` class representing the Insteon or X10 device address.
+* **add_device_not_active_callback**: Used by the control software to register a callback which is called when a device in the All-Link database does not respond to a device information request. During startup, each device is queried for its device information. If a device does not respond after five attempts, the device is determined to be unavailable and the registered callback is called to notify the control software of the unresponsive device. The callback implements the following interface: 
 
 ## PLM Class
 
