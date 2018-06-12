@@ -33,42 +33,149 @@ The `Message` class has the following public methods:
     * **other**: The message to compare the current message to for pattern matching.
 
 ## AllLinkCleanupFailureReport
+Public properties:
+* **address**:
+* **group**:
+
+Public methods:
+* **from_raw_message**:
+
 
 ## AllLinkCleanupStatusReport
+Public properties:
+acknak
+isack
+isnak
+
+Public methods:
+from_raw_message
+
 
 ## AllLinkComplete
+Public properties:
+'address', 'category', 'firmware', 'group', ''iscontroller', 'isdeleted', 'isresponder', 'linkcode', 'subcategory'
+
+Public methods:
+'from_raw_message', 
+
 
 ## AllLinkRecordResponse
+Public properties:
+'address', 'controlFlags', 'group', 'isController', 'isRecordinuse', 'isSlave', 'linkdata1', 'linkdata2', 'linkdata3'
+
+Public methods:
+'from_raw_message', 
+
 
 ## ButtonEventReport
+Public properties:
+
+Public methods:
+'from_raw_message', 
+
 
 ## CancelAllLinking
+Public properties:
+
+Public methods:
+'from_raw_message', 
+
 
 ## ExtendedReceive
+Public properties:
+
+Public methods:
+'from_raw_message', 
+
 
 ## ExtendedSend
+Public properties:
+
+Public methods:
+'from_raw_message', 
+
 
 ## GetFirstAllLinkRecord
+Public properties:
+
+Public methods:
+'from_raw_message', 
+
 
 ## GetIMInfo
+Public properties:
+
+Public methods:
+'from_raw_message', 
+
 
 ## GetImConfiguration
+Public properties:
+
+Public methods:
+'from_raw_message', 
+
 
 ## GetNextAllLinkRecord
+Public properties:
+
+Public methods:
+'from_raw_message', 
+
 
 ## ResetIM
+Public properties:
+
+Public methods:
+'from_raw_message', 
+
 
 ## SendAlllinkCommand
+Public properties:
+
+Public methods:
+'from_raw_message', 
+
 
 ## StandardReceive
+Public properties:
+
+Public methods:
+'from_raw_message', 
+
 
 ## StandardSend
+Public properties:
+
+Public methods:
+'from_raw_message', 
+
 
 ## StartAllLinking
+Public properties:
+
+Public methods:
+'from_raw_message', 
+
 
 ## UserReset
+Public properties:
+
+Public methods:
+'from_raw_message', 
+
 
 ## X10received
+Public properties:
+
+Public methods:
+'from_raw_message', 
+
 
 ## X10send
+Public properties:
+
+Public methods:
+'from_raw_message', 
+
 
