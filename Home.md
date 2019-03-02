@@ -1,6 +1,3 @@
-<<<<<<< HEAD
-Welcome to the python-insteonplm wiki!
-=======
 # General Overview
 This is a Python package to interface with an Insteon Modem. It has been tested to work with most USB or RS-232 serial based devices such as the 2413U, 2412S, and 2448A7. Other models have not been tested but the underlying protocol has not changed much over time so it would not be surprising if it worked with a number of other models. If you find success with something, please let us know.
 
@@ -28,4 +25,3 @@ While the documentation here may be helpful, if you want to see working code, pl
 * States
     * State Class
 
->>>>>>> upstream/master
