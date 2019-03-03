@@ -8,8 +8,8 @@ This insteonplm package was created primarily to support an INSTEON PLM module f
 While the documentation here may be helpful, if you want to see working code, please look at the [`tools.py`](https://github.com/nugget/python-insteonplm/blob/master/insteonplm/tools.py) module for an example that demonstrates the use of many of the basic functions of the module.
 
 # Contents
-* Installation
-* Getting Started
+* [Installation](Installation)
+* [Getting Started](Getting-Started)
 * [Vocabulary](Vocabulary)
 * [The Startup Process](Startup-Process)
 * [IM Class](IM-Class)
