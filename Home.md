@@ -16,8 +16,11 @@ While the documentation here may be helpful, if you want to see working code, pl
     * [PLM subclass](IM-Class#plm-class)
     * [Hub subclass](IM-Class#hub-class)
 * [Messages](Messages)
-    * How messages are sent
-    * How messages are received
+    * [Sending Device Messages](Messages#sending-device-messages)
+    * [Receiving Device Responses](Messages#receiving-device-responses)
+    * [Receiving Asynchronous Device Messages](Messages#receiving-asynchronous-device-messages)
+    * [Sending PLM Messages](Messages#sending-plm-messages)
+    * [Receiving PLM Messages](Messages#receiving-plm-messages)
     * [Message Classes](Message-Class)
 * Devices
     * Device Class

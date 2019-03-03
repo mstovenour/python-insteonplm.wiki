@@ -70,11 +70,9 @@ IM.send_msg()
     await asyncio.sleep(msg_info.wait_timeout, …)
 ```
 
-# Asyncio Callbacks
-
 `IM.data_received()`
 
-* This is called by `asyncio.Protocol` when there is data ready from the PLM / Hub.  This uses an `asyncio.Queue()` to first store the data then retrieve for processing.  The asyncio queue decouples receiving from processing to prevent deadlocks.
+* This is an Asyncio callback called by `asyncio.Protocol` when there is data ready from the PLM / Hub.  This uses an `asyncio.Queue()` to first store the data then retrieve for processing.  The asyncio queue decouples receiving from processing to prevent deadlocks.
 
 ```python
     IM._buffer.put_nowait(data)
