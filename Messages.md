@@ -55,7 +55,7 @@ IM.send_msg()
 # Receiving PLM Messages
 `IM._get_message_from_send_queue()`
 
-    This is a while() loop that runs continuously processing messages from the send queue.  It is an async function that blocks waiting for _send_queue.get() to return; then sends the message and finally sleeps for the timeout.
+* This is a `while()` loop that runs continuously processing messages from the send queue.  It is an async function that blocks waiting for `_send_queue.get()` to return; then sends the message and finally sleeps for the timeout.
 
 ```python
     await IM._send_queue.get()
@@ -74,7 +74,7 @@ IM.send_msg()
 
 `IM.data_received()`
 
-    This is called by `asyncio.Protocol` when there is data ready from the PLM / Hub.  This uses an `asyncio.Queue()` to first store the data then retrieve for processing.  The asyncio queue decouples receiving from processing to prevent deadlocks.
+* This is called by `asyncio.Protocol` when there is data ready from the PLM / Hub.  This uses an `asyncio.Queue()` to first store the data then retrieve for processing.  The asyncio queue decouples receiving from processing to prevent deadlocks.
 
 ```python
     IM._buffer.put_nowait(data)
@@ -82,7 +82,7 @@ IM.send_msg()
     IM._peel_messages_from_buffer()
 ```
 
-    This is a relatively advanced bit of code that de-serializes the incoming byte stream from the PLM.  It uses the message factory to consume variable length chunks of the incoming stream, converting the stream of bytes into discrete messages.  This work  continues until there is too little data left to parse a complete message.  The remaining buffer is saved for a future run after more data arrives.
+* This is a relatively advanced bit of code that de-serializes the incoming byte stream from the PLM.  It uses the message factory to consume variable length chunks of the incoming stream, converting the stream of bytes into discrete messages.  This work  continues until there is too little data left to parse a complete message.  The remaining buffer is saved for a future run after more data arrives.
 
 ```python
     buffer.extend(IM._unpack_buffer())
