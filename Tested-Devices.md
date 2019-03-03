@@ -1,7 +1,7 @@
 ### Tested Devices
 The following devices have been tested to work.
 
-For a list of all devices that are likely to work please look at the [Device Status](https://github.com/nugget/python-insteonplm/wiki/Device-Status) page. If you can demonstrate that a device works with this solution please let us know so we can added to the known good device list.
+For a list of all devices that are likely to work please look at the [Device Status](Device-Status) page. If you can demonstrate that a device works with this solution please let us know so we can added to the known good device list.
 
 Most Category Dimmable Lighting Control (0x01), Switched Lighting Control (0x02) and Security, Heath and Safety (0x10) devices should work well. There are over 150 devices that should work based on the current code.
 

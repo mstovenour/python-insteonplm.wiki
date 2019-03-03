@@ -11,18 +11,18 @@ While the documentation here may be helpful, if you want to see working code, pl
 * Installation
 * Getting Started
 * [Vocabulary](Vocabulary)
-* [The Startup Process](https://github.com/nugget/python-insteonplm/wiki/Startup-Process)
-* [IM Class](https://github.com/nugget/python-insteonplm/wiki/IM-Class)
-    * [PLM subclass](https://github.com/nugget/python-insteonplm/wiki/IM-Class#plm-class)
-    * [Hub subclass](https://github.com/nugget/python-insteonplm/wiki/IM-Class#hub-class)
-* [Messages](https://github.com/nugget/python-insteonplm/wiki/Messages)
+* [The Startup Process](Startup-Process)
+* [IM Class](IM-Class)
+    * [PLM subclass](IM-Class#plm-class)
+    * [Hub subclass](IM-Class#hub-class)
+* [Messages](Messages)
     * How messages are sent
     * How messages are received
-    * [Message Classes](https://github.com/nugget/python-insteonplm/wiki/Message-Class)
+    * [Message Classes](Message-Class)
 * Devices
     * Device Class
     * X10 Device Class
-    * [Tested Devices](https://github.com/nugget/python-insteonplm/wiki/Tested-Devices)
+    * [Tested Devices](Tested-Devices)
 * States
     * State Class
 
