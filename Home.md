@@ -10,6 +10,7 @@ While the documentation here may be helpful, if you want to see working code, pl
 # Contents
 * Installation
 * Getting Started
+* [Vocabulary](https://github.com/nugget/python-insteonplm/wiki/Vocabulary)
 * [The Startup Process](https://github.com/nugget/python-insteonplm/wiki/Startup-Process)
 * [IM Class](https://github.com/nugget/python-insteonplm/wiki/IM-Class)
     * [PLM subclass](https://github.com/nugget/python-insteonplm/wiki/IM-Class#plm-class)
